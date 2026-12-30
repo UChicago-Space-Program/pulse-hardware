@@ -13575,7 +13575,7 @@
 		)
 		(uuid "0da7b4c1-f172-4ee0-808a-5592272fb4ff")
 	)
-	(label "3V3"
+	(label "SW_3V3"
 		(at 345.44 29.21 0)
 		(effects
 			(font
@@ -13645,7 +13645,7 @@
 		)
 		(uuid "19987b34-de68-4e1d-aaae-15e120661612")
 	)
-	(label "3V3"
+	(label "SW_3V3"
 		(at 142.24 106.68 0)
 		(effects
 			(font
@@ -13685,7 +13685,7 @@
 		)
 		(uuid "24d8f546-1105-4c09-a949-024437521102")
 	)
-	(label "3V3"
+	(label "SW_3V3"
 		(at 386.08 113.03 0)
 		(effects
 			(font
@@ -13915,7 +13915,7 @@
 		)
 		(uuid "613370cf-98f2-4340-9239-0de1f4f9026d")
 	)
-	(label "3V3"
+	(label "SW_3V3"
 		(at 154.94 203.2 0)
 		(effects
 			(font
@@ -13924,6 +13924,16 @@
 			(justify left bottom)
 		)
 		(uuid "62413ec5-7178-455e-9875-aaf9e0c3b81f")
+	)
+	(label "I2C_SDA"
+		(at 95.25 340.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "64124ddb-1f28-480f-96f5-0bf6331beca2")
 	)
 	(label "OSCVDD"
 		(at 219.71 139.7 0)
@@ -13945,7 +13955,7 @@
 		)
 		(uuid "686b2feb-08f8-4829-81df-183b843e068c")
 	)
-	(label "5V"
+	(label "5V_S"
 		(at 96.52 19.05 0)
 		(effects
 			(font
@@ -14215,7 +14225,7 @@
 		)
 		(uuid "a653b018-f31e-4d69-96ac-3903a10e929c")
 	)
-	(label "3V3"
+	(label "SW_3V3"
 		(at 220.98 107.95 0)
 		(effects
 			(font
@@ -14505,6 +14515,16 @@
 		)
 		(uuid "db1eefb5-225f-4670-9ffb-414af11ed065")
 	)
+	(label "I2C_SCL"
+		(at 95.25 342.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "db48aabb-a4af-47ab-8650-ac7b3c52f2e2")
+	)
 	(label "RTCC_MFP"
 		(at 92.71 99.06 0)
 		(effects
@@ -14535,7 +14555,7 @@
 		)
 		(uuid "ded5557d-afc9-42d7-8033-73b1b5ab8775")
 	)
-	(label "5V"
+	(label "5V_S"
 		(at 113.03 374.65 0)
 		(effects
 			(font
@@ -14765,28 +14785,6 @@
 			)
 		)
 	)
-	(global_label "I2C_SCL"
-		(shape input)
-		(at 95.25 342.9 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5e51ab27-1948-4796-abbd-00c5cd7faf95")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 84.7053 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "DATA_LASERS_S-"
 		(shape input)
 		(at 154.94 293.37 180)
@@ -14800,28 +14798,6 @@
 		(uuid "61d4d107-a91b-42d7-a350-541f399be181")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 135.8682 293.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "I2C_SDA"
-		(shape input)
-		(at 95.25 340.36 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8a97e5cb-19b5-4982-80e1-23d13d3559c3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 84.6448 340.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
