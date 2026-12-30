@@ -50,7 +50,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "00000000_00000000_000010f5_ffffffaf",
+    "visible_layers": "00000000_00000000_000010f5_fffffdef",
     "zone_display_mode": 0
   },
   "git": {
@@ -102,8 +102,6 @@
       103,
       103,
       74,
-      103,
-      103,
       103,
       103
     ],

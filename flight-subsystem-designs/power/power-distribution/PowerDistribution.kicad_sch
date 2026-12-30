@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "7c5a015a-5b4f-4b5c-9bf9-4b89ce9a73a3")
 	(paper "A4")
 	(title_block
@@ -295,11 +295,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "0c8af498-67cf-4094-9dfa-cf55c10777f9")
 		(property "Sheetname" "Regulators"
 			(at 85.09 64.0584 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -309,6 +311,8 @@
 		)
 		(property "Sheetfile" "regulators.kicad_sch"
 			(at 85.09 86.9446 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -397,11 +401,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "187508dd-3066-4e98-aa1b-85dcaf36b531")
 		(property "Sheetname" "Deployment"
 			(at 177.8 83.0576 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -411,6 +417,8 @@
 		)
 		(property "Sheetfile" "deployment.kicad_sch"
 			(at 177.8 97.1554 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -469,11 +477,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "19fac65c-556e-44cb-a3ad-6b621cb01473")
 		(property "Sheetname" "Switches"
 			(at 177.8 64.0076 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -483,6 +493,8 @@
 		)
 		(property "Sheetfile" "switches.kicad_sch"
 			(at 177.8 78.1054 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -541,11 +553,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "3e64ef40-6854-4352-ae82-05e7be8eedfd")
 		(property "Sheetname" "Charging"
 			(at 85.09 102.1076 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -555,6 +569,8 @@
 		)
 		(property "Sheetfile" "charging.kicad_sch"
 			(at 85.09 126.3654 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -613,11 +629,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "62eb2b30-6ec5-4410-bb3a-c465abc3378f")
 		(property "Sheetname" "Connectors"
 			(at 123.19 118.6176 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -627,6 +645,8 @@
 		)
 		(property "Sheetfile" "connectors.kicad_sch"
 			(at 123.19 149.2254 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -765,11 +785,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "e2fe28e9-06f2-4dc7-9ae6-d1256452e48d")
 		(property "Sheetname" "Control"
 			(at 123.19 64.0076 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -779,6 +801,8 @@
 		)
 		(property "Sheetfile" "control.kicad_sch"
 			(at 123.19 113.6654 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -987,11 +1011,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "ef185ab7-30a8-41dd-b5fb-593db362750d")
 		(property "Sheetname" "Sensors"
 			(at 177.8 102.1076 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1001,6 +1027,8 @@
 		)
 		(property "Sheetfile" "sensors.kicad_sch"
 			(at 177.8 149.2254 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)

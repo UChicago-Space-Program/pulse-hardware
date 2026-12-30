@@ -66,7 +66,7 @@
           "pad_connection": 1,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_spoke_width": 1.0
         }
       },
       "diff_pair_dimensions": [
@@ -276,7 +276,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "4.0.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -930,16 +930,16 @@
       {
         "filename": "PowerDistribution.kicad_sch",
         "name": "PowerDistribution",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "7c5a015a-5b4f-4b5c-9bf9-4b89ce9a73a3"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR19,#PWR91,#PWR93,#PWR101",
     "variants": []
   },
   "sheets": [
     [
       "7c5a015a-5b4f-4b5c-9bf9-4b89ce9a73a3",
-      "Root"
+      "PowerDistribution"
     ],
     [
       "19fac65c-556e-44cb-a3ad-6b621cb01473",
